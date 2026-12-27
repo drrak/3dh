@@ -1534,6 +1534,17 @@ G (GO TO)<br>
 </div>
 </div></article>
 
+<article><div class="txt" id="78">
+<h2>Windows, Spotify, GeForce NOW</h2><h1><a href="#78">Przekierowanie komendą mklink</a></h1>
+<p class="dat">27.12.2026</p>
+<div id="p78">
+<p>Po pierwsze zamknij modyfikowany program, w tym przykładzie będzie to Spotify. Kolejny krok to przeniesienie całego katalogu "Data" Spotify (<span>%LocalAppData%\Spotify</span>) z dysku C na dysk D (<span>D:\Spotify\Data</span>). Ostatni krok musisz zrobić w wierszu poleceń jako administrator:</p>
+<pre translate="no">cmd<br>
+mklink /D "%LocalAppData%\Spotify\Data" "D:\Spotify\Data"</pre>
+<p>Gdybyś chciał wrócić do poprzednich ustawień, po prostu usuń plik "Data" z dysku C. Folder jest z małą strzałką jak przy utworzonych skrótach.</p>
+</div>
+</div></article>
+
 
 </main>
 
